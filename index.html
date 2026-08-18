@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informatiker Portfolio & Web-Grundlagen</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mein Portfolio als Informatiker</h1>
+      <p class="subtitle">
+        Willkommen! Hier erfährst du mehr über mich und wie das Web
+        funktioniert.
+      </p>
+      <nav>
+        <a href="#about">Über mich</a>
+        <a href="#skills">Fähigkeiten</a>
+        <a href="#web-basics">Wie funktioniert das Web?</a>
+        <a href="#demo">Statuscode-Demo</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="card">
+        <h2>Über mich</h2>
+        <p>
+          Hallo! Ich bin <strong>Ayman und Informatiker</strong> von Beruf. Ich
+          begeistere mich für moderne Softwareentwicklung, sauberen Code und die
+          Funktionsweise von Webtechnologien.
+        </p>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Meine Fähigkeiten</h2>
+        <ul class="skills-list">
+          <li>
+            <span class="highlight">HTML5 & CSS3</span> - Webdesign & Struktur
+          </li>
+          <li>
+            <span class="highlight">JavaScript</span> - Interaktive Web-Logik
+          </li>
+          <li>
+            <span class="highlight">Java</span> - Objektorientierte
+            Programmierung & Backend
+          </li>
+          <li>
+            <span class="highlight">Problem-Analyse</span> - Strukturierte
+            Fehlersuche & Lösungen
+          </li>
+          <li>
+            <span class="highlight">Design Patterns</span> - Bewährte
+            Software-Entwurfsmuster
+          </li>
+        </ul>
+      </section>
+
+      <section id="web-basics" class="card">
+        <h2>Wie funktioniert das Web?</h2>
+
+        <div class="info-box">
+          <h3>1. Internet und Web</h3>
+          <p>
+            Das Internet verbindet Rechner weltweit; das Web (WWW) nutzt diese
+            Infrastruktur zur Anzeige von Seiten über HTTP.
+          </p>
+        </div>
+
+        <div class="info-box">
+          <h3>2. Client & Server</h3>
+          <p>
+            Der <span class="highlight">Client</span> (Browser) sendet Requests,
+            der <span class="highlight">Server</span> antwortet mit Responses
+            (HTML, CSS, JS).
+          </p>
+        </div>
+
+        <div class="info-box">
+          <h3>3. HTTP & Statuscodes</h3>
+          <p>
+            Der Server sendet Statuscodes mit: z. B.
+            <span class="highlight">200 OK</span> für Erfolg oder
+            <span class="highlight">404</span> wenn etwas fehlt.
+          </p>
+        </div>
+      </section>
+
+      <section id="demo" class="card">
+        <h2>Statuscode-Demo</h2>
+        <p>
+          Klicke auf die Buttons, um zu simulieren, wie ein Server auf Anfragen
+          antwortet:
+        </p>
+
+        <div class="demo-box">
+          <button id="btn-200">Simuliere 200 OK</button>
+          <button id="btn-404">Simuliere 404 Not Found</button>
+          <div id="output" class="output">Warte auf Aktion...</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 - Erstellt von Ayman AL Hawamda als Informatiker |
+        Mini-Webprojekt
+      </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
